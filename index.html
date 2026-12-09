@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en-US">
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Nan & Pops Ice Cream</title>
+    <title translate="no">Nan &amp; Pops Ice Cream</title>
     <link rel="icon" type="image/x-icon" href="img/helado.ico">
 
     <!-- Resource hints -->
@@ -31,6 +31,7 @@
 
     <!-- Styles -->
     <link rel="stylesheet" href="styles.min.css">
+    <link rel="stylesheet" href="scoop-game.css?v=5">
 </head>
 
 <body>
@@ -52,7 +53,7 @@
     <div class="header-content">
       <a href="#home" class="logo">
         <div class="logo-icon">
-          <img src="img/logo.webp" alt="Nan & Pop’s Ice Cream Logo" loading="eager" fetchpriority="high">
+          <img src="img/logo.webp" alt="Nan &amp; Pops Ice Cream" loading="eager" fetchpriority="high">
         </div>
       </a>
 
@@ -61,7 +62,8 @@
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#flavors">Products</a></li>
-          <li><a href="#gallery">Flavours</a></li>
+          <li><a href="#scoop-game">Flavor Game</a></li>
+          <li><a href="#gallery">Flavors</a></li>
           <li><a href="#story">Meet Us</a></li>
           <li><a href="#visit">Visit Us</a></li>
         </ul>
@@ -84,7 +86,7 @@
               <circle cx="12" cy="12" r="10"/>
               <polyline points="12 6 12 12 16 14"/>
             </svg>
-            <span class="nav-order__label">Order For Pickup</span>
+            <span class="nav-order__label">Order for Pickup</span>
           </a>
 
           <a href="https://www.order.store/co/store/nan-%26-pops-ice-cream-shop/EaqRjp-5SSuxaymJscZgNQ"
@@ -112,7 +114,7 @@
       </nav>
 
       <!-- Botón hamburguesa -->
-      <button class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <button class="mobile-menu-btn" aria-label="Navigation menu" aria-controls="main-nav" aria-expanded="false">☰</button>
     </div>
   </div>
 </header>
@@ -137,8 +139,8 @@
 
   <a href="https://nan-pops-ice-cream-shop-llc.square.site/?owg-fulfillment=pickup&fulfillment=PICKUP&location=11f135313c6815f28c903cecef6dbab4&location_id=LYZRK7PAME6SC&rwg_token=AFd1xnH_M3Gkw2WWq5c5WNFDYI9xzoJuhTVzgjR7vM0CeEDByo49UGEo6RFK0QTAkpSTBHNL5DIfB003nbqDBUKDNurzOYnVIhGyZu1iLL-DHAigAhcO_Hs%3D"
      class="order-fab__item order-fab__item--order"
-     target="_blank" rel="noopener noreferrer" aria-label="Order For Pickup">
-    <span class="order-fab__label">Order For Pickup</span>
+     target="_blank" rel="noopener noreferrer" aria-label="Order for Pickup">
+    <span class="order-fab__label">Order for Pickup</span>
     <span class="order-fab__cream">
       <span class="order-fab__circle">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -214,7 +216,7 @@
                             <circle cx="12" cy="12" r="10"/>
                             <polyline points="12 6 12 12 16 14"/>
                         </svg>
-                        Order For Pickup
+                        Order for Pickup
                     </a>
 
                     <a href="https://www.order.store/co/store/nan-%26-pops-ice-cream-shop/EaqRjp-5SSuxaymJscZgNQ"
@@ -255,7 +257,7 @@
             <div class="section-title">
                 <h2>Classics</h2>
                 <p>
-                  <strong>The taste of happiness — Classic Ice Cream For Every Season..</strong>
+                  <strong>Classic ice cream for every season.</strong>
                 </p>
             </div>
 
@@ -294,7 +296,7 @@
                     </div>
                     <div class="flavor-content">
                         <h3>Banana Split</h3>
-                        <p>Fresh banana, ice cream, whipped cream and cherries. A timeless classic that delights instantly.</p>
+                        <p>Fresh banana and ice cream topped with whipped cream and cherries.</p>
                         <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">3 scoops of your choice + 4 toppings</span></div>
                         <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">$9.75</span>
                         <div class="flavor-meta">
@@ -310,7 +312,7 @@
               </div>
               <div class="flavor-content">
               <h3>Sundaes</h3>
-              <p>Your choice of scoop(s) and any 2 toppings. Includes whipped cream and cherry.</p>
+              <p>Choose one or two scoops and any two toppings. Each sundae comes with whipped cream and a cherry.</p>
               <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">Small</span>
               <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">1 scoop $6.50</span></div>
               <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">Large</span>
@@ -328,7 +330,7 @@
                     </div>
                     <div class="flavor-content">
                         <h3>Brownie Sundae</h3>
-                        <p>Build it your way: 2 Scoops, 1 sauce, and 1 topping, paired with warm brownie wedges.</p>
+                        <p>Warm brownie wedges with two scoops of ice cream, one sauce, and one topping of your choice.</p>
                         <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">$9.50</span>
                         <div class="flavor-meta">
                             <span class="flavor-tag">Specialties</span>
@@ -345,9 +347,9 @@
                         <h3>Bubble Waffle Bites</h3>
                         <p>Fresh bubble waffle pieces layered with your choice of ice cream and toppings.</p>
                         <span class="flavor-tag" style="background: #D7E8CF; color: #000;">Mini</span>
-                        <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">1 Scoop 1 Topping $7.50</span>
+                        <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">1 scoop + 1 topping · $7.50</span>
                         <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">Large</span>
-                        <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">2 Scoop 2 Topping $12.50</span></div>
+                        <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">2 scoops + 2 toppings · $12.50</span></div>
                         <div class="flavor-meta">
                             <span class="flavor-tag">Bubble Waffle</span>
                         </div>
@@ -361,9 +363,9 @@
                     </div>
                     <div class="flavor-content">
                         <h3>Milkshakes</h3>
-                        <p>Creamy Milkshakes Made With any Flavor You Choose. Includes Whipped Cream And Cherry.</p>
+                        <p>Choose your favorite flavor for a milkshake topped with whipped cream and a cherry.</p>
                         <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">$7.99</span>
-                        <span class="flavor-tag" style="background: #D7E8CF; color: #000;">Add malt +0.50</span>
+                        <span class="flavor-tag" style="background: #D7E8CF; color: #000;">Add malt for $0.50</span>
                         <div class="flavor-meta">
                             <span class="flavor-tag">Specialties</span>
                         </div>
@@ -399,7 +401,7 @@
                     </div>
                     <div class="flavor-content">
                         <h3>Cup</h3>
-                        <p>Select Your Size And Flavors.</p>
+                        <p>Choose your size and flavors.</p>
                     <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">Junior</span>
                     <span class="flavor-tag" style="background: var(--pastel-blue); color: #000;">$3.95</span></div>
                     <div><span class="flavor-tag" style="background: #D7E8CF; color: #000;">Small</span>
@@ -479,6 +481,71 @@
               </div> <!-- End container -->
       </section>
 
+<!-- ********** SECCIÓN 3: SCOOP GAME  ********** -->
+
+<section id="scoop-game" class="scoop-game notranslate" lang="en-US" translate="no" aria-labelledby="scoop-title">
+  <div class="scoop-layout">
+    <div class="scoop-intro">
+      <h2 id="scoop-title">What the Scoop?!</h2>
+      <p class="scoop-lede">One of these flavors is from our shop. We made up the other just for this game.</p>
+    </div>
+
+    <div class="scoop-stage" hidden>
+      <div class="scoop-ticket">
+        <div class="scoop-ticket-head"><img src="img/logo.webp" alt="Nan &amp; Pops" width="83" height="35" loading="lazy" decoding="async"></div>
+        <div class="scoop-window">
+          <img class="scoop-portrait" alt="" loading="lazy" decoding="async">
+          <span class="scoop-photo-fallback" hidden>Photo unavailable</span>
+          <canvas class="scoop-foil" aria-hidden="true"></canvas>
+        </div>
+        <div class="scoop-caption">
+          <span class="scoop-spark" aria-hidden="true">✦</span>
+          <span class="scoop-label"><span data-caption>Mystery flavor</span><span data-caption-size aria-hidden="true"></span></span>
+          <span class="scoop-spark" aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <canvas class="scoop-streamers" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="scoop-play" hidden>
+      <div class="scoop-turn">
+        <div data-step="guess">
+          <p class="scoop-prompt" id="scoop-guess-title" tabindex="-1">Which flavor is on our menu?</p>
+          <div class="scoop-choices" role="group" aria-labelledby="scoop-guess-title">
+            <button type="button" class="scoop-choice"><span aria-hidden="true">A</span><b></b></button>
+            <button type="button" class="scoop-choice"><span aria-hidden="true">B</span><b></b></button>
+          </div>
+        </div>
+        <div data-step="loading" hidden>
+          <p class="scoop-prompt" role="status">Loading the flavor photo…</p>
+        </div>
+        <div data-step="scratch" hidden>
+          <p class="scoop-prompt">Scratch the card to see the answer.</p>
+          <p class="scoop-detail">Drag your finger or mouse across the card, or use the button below.</p>
+          <button type="button" class="scoop-primary" data-reveal><span>Reveal the flavor</span><span aria-hidden="true">✦</span></button>
+        </div>
+        <div data-step="result" hidden>
+          <p class="scoop-prompt" data-answer tabindex="-1">
+            <span class="scoop-miss" hidden><span>You picked</span> <span class="scoop-strike" lang="en"></span></span>
+            <span data-answer-text></span>
+          </p>
+          <p class="scoop-detail">Stop by our Longwood shop to see what we’re scooping today.</p>
+        </div>
+      </div>
+      <div data-result-actions hidden>
+        <div class="scoop-actions">
+          <a class="scoop-primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Nan+%26+Pops+Ice+Cream+Shop%2C+351+N+Ronald+Reagan+Blvd%2C+Suite+1005%2C+Longwood%2C+FL+32750" target="_blank" rel="noopener noreferrer">Get Directions <span aria-hidden="true">↗</span></a>
+          <button type="button" class="scoop-secondary" data-share>Challenge a friend</button>
+        </div>
+        <button type="button" class="scoop-next" data-next>Next card <span aria-hidden="true">→</span></button>
+        <span class="scoop-share-status" role="status"></span>
+        <input class="scoop-link" type="text" aria-label="Link to the challenge" readonly hidden>
+      </div>
+    </div>
+    <noscript><a class="scoop-primary" href="#gallery">Explore our flavors</a></noscript>
+  </div>
+</section>
+
 <!-- ********** SECCIÓN 4: GALERÍA / LISTA COMPLETA DE SABORES ********** -->
 
 <section id="gallery">
@@ -488,52 +555,51 @@
     <!-- ===== TÍTULO PRINCIPAL ===== -->
 
     <div class="section-title">
-      <h2>Constant Flavor Rotation</h2>
-      <h2><strong>We Rotate Our Menu Constantly!</strong></h2>
-      <h1>Explore Some Of Our Collection and Contact us For Today’s Line Up.</h1>
+      <h2>Our Rotating Flavors</h2>
+      <p>Here are some of the flavors we serve throughout the year.</p>
     </div>
 
     <!-- ===== SABORES REGULARES ===== -->
 
     <div class="menu-section">
-      <div class="gallery-grid">
+      <div class="gallery-grid notranslate" translate="no">
 
         <div class="gallery-item">
           <img src="img/German Chocolate.webp" alt="German Chocolate" loading="lazy" decoding="async">
           <p>German Chocolate</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="2" data-decoy="The Dizzy Pelican">
           <img src="img/The Salty Turtle.webp" alt="The Salty Turtle" loading="lazy" decoding="async">
           <p>The Salty Turtle</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="4" data-decoy="Campfire Crunch">
           <img src="img/Insta Graham.webp" alt="Insta Graham" loading="lazy" decoding="async">
           <p>Insta Graham</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="8" data-decoy="Cinnamon Crumble">
           <img src="img/Apple strudel.webp" alt="Apple Strudel" loading="lazy" decoding="async">
           <p>Apple Strudel</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="9" data-decoy="Cupcake Confetti">
           <img src="img/Birthday Cake.webp" alt="Birthday Cake" loading="lazy" decoding="async">
           <p>Birthday Cake</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="10" data-decoy="Maple Praline">
           <img src="img/Butter Pecan.webp" alt="Butter Pecan" loading="lazy" decoding="async">
           <p>Butter Pecan</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="11" data-decoy="Caramel Carousel">
           <img src="img/Butterscotch Swirl.webp" alt="Butterscotch Swirl" loading="lazy" decoding="async">
           <p>Butterscotch Swirl</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="6" data-decoy="The Cookie Bandit">
           <img src="img/C is for cookie.webp" alt="C is for Cookie" loading="lazy" decoding="async">
           <p>C is for Cookie</p>
         </div>
@@ -553,7 +619,7 @@
           <p>Chocolate Peanut Butter</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="5" data-decoy="Lemon Meringue Twist">
           <img src="img/Key lime pie.webp" alt="Key Lime Pie" loading="lazy" decoding="async">
           <p>Key Lime Pie</p>
         </div>
@@ -568,7 +634,7 @@
           <p>Strawberry</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="21" data-decoy="Cinnamon Cocoa">
           <img src="img/Mexican hot chocolate.webp" alt="Mexican Hot Chocolate" loading="lazy" decoding="async">
           <p>Mexican Hot Chocolate</p>
         </div>
@@ -588,7 +654,7 @@
           <p>Vanilla Bean</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="3" data-decoy="Midnight Kazoo">
           <img src="img/Cherry oblivion.webp" alt="Cherry Oblivion" loading="lazy" decoding="async">
           <p>Cherry Oblivion</p>
         </div>
@@ -598,42 +664,42 @@
           <p>Mango Ice Cream</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="7" data-decoy="Raspberry Fudge Ripple">
           <img src="img/ChocolateRas.webp" alt="Chocolate Raspberry Truffle" loading="lazy" decoding="async">
           <p>Chocolate Raspberry Truffle</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="13" data-decoy="Boardwalk Taffy">
           <img src="img/Cotton.webp" alt="Cotton Candy" loading="lazy" decoding="async">
           <p>Cotton Candy</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="12" data-decoy="Cosmic Cappuccino">
           <img src="img/Stellar coffee.webp" alt="Stellar Coffee" loading="lazy" decoding="async">
           <p>Stellar Coffee</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="14" data-decoy="Honey Caramel">
           <img src="img/Dulce de Leche.webp" alt="Dulce de Leche" loading="lazy" decoding="async">
-          <p>Dulce de Leche</p>
+          <p lang="es">Dulce de Leche</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="15" data-decoy="Coconut Cloud">
           <img src="img/Toasted Coconut.webp" alt="Toasted Coconut" loading="lazy" decoding="async">
           <p>Toasted Coconut</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="16" data-decoy="Sunset Swirl">
           <img src="img/dreamsicle.webp" alt="Dreamsicle" loading="lazy" decoding="async">
           <p>Dreamsicle</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="1" data-decoy="Lost Flip-Flop">
           <img src="img/garbage can.webp" alt="Garbage Can" loading="lazy" decoding="async">
           <p>Garbage Can</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="17" data-decoy="Banana Bread Pudding">
           <img src="img/bananaice.webp" alt="Banana Cream Pie" loading="lazy" decoding="async">
           <p>Banana Cream Pie</p>
         </div>
@@ -643,17 +709,17 @@
           <p>Cookie Dough</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="20" data-decoy="Velvet Cheesecake">
           <img src="img/red.webp" alt="Red Velvet Cake" loading="lazy" decoding="async">
           <p>Red Velvet Cake</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="18" data-decoy="Rainbow Lemonade">
           <img src="img/Rainbow.webp" alt="Rainbow Sherbet" loading="lazy" decoding="async">
           <p>Rainbow Sherbet</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="24" data-decoy="Captain Confetti">
           <img src="img/super.webp" alt="Superman" loading="lazy" decoding="async">
           <p>Superman</p>
         </div>
@@ -663,17 +729,17 @@
           <p>Rum Raisin</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="23" data-decoy="Strawberry Shortbread">
           <img src="img/strawberry cheesec.webp" alt="Strawberry Cheesecake" loading="lazy" decoding="async">
           <p>Strawberry Cheesecake</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="22" data-decoy="Blackberry Cobbler">
           <img src="img/Black Raspberry.webp" alt="Black Raspberry" loading="lazy" decoding="async">
           <p>Black Raspberry</p>
         </div>
 
-        <div class="gallery-item">
+        <div class="gallery-item" data-scoop-id="19" data-decoy="Sea Salt Blondie">
           <img src="img/salte.webp" alt="Salted Caramel Brownie" loading="lazy" decoding="async">
           <p>Salted Caramel Brownie</p>
         </div>
@@ -685,7 +751,7 @@
     <div class="non-dairy-section">
 
       <div class="section-title non-dairy-title">
-        <h2><strong>Non-Dairy And No Sugar Added Options Available!</strong></h2>
+        <h2>We also offer dairy-free options and flavors with no added sugar.</h2>
       </div>
   </div>
 
@@ -704,7 +770,7 @@
 
             <div class="cta-buttons">
                 <a href="#home" class="btn btn-primary btn-lg">
-                   Order Delivery Now 🛵
+                Order Delivery Now 🛵
                 </a>
 
                 <a href="#visit" class="btn btn-outline btn-lg">
@@ -721,8 +787,8 @@
   <div class="container">
 
     <div class="section-title">
-      <h2>Why Choose Nan & Pops?</h2>
-      <p><strong>It is choosing quality, connection, and an environment designed to make everyone feel welcome.</strong></p>
+      <h2>Why Choose <span translate="no">Nan &amp; Pops</span>?</h2>
+      <p><strong>Bring your family, meet a friend, or stop by for a scoop. Everyone is welcome.</strong></p>
     </div>
 
     <div class="carousel-container">
@@ -734,7 +800,7 @@
 
           <div class="card-container">
             <div class="reason-image"><img src="img/familia.webp" alt="Family" loading="lazy" decoding="async"></div>
-            <h3>A Place to Share Together</h3>
+            <h3>A Place to Spend Time Together</h3>
             <p>We’ve created a warm and welcoming space where families can enjoy time together, laugh, talk, and make lasting memories. Every visit becomes a special moment for both kids and adults.</p>
           </div>
 
@@ -782,7 +848,7 @@
     <div class="story-content">
 
         <div class="section-title">
-            <h2>Welcome to Nan & Pop’s</h2>
+            <h2>Welcome to <span translate="no">Nan &amp; Pops</span></h2>
         </div>
 
         <div class="story-text">
@@ -795,14 +861,14 @@
         </div>
 
         <div class="story-button-wrapper">
-            <a href="#visit" class="btn btn-outline">Send us a Message</a>
+            <a href="#visit" class="btn btn-outline">Plan Your Visit</a>
         </div>
 
     </div>
 </section>
 
 
-<!-- ********** SECCIÓN 7: TESTIMONIOS (TESTIMONIALS) ********** -->
+<!-- ********** TESTIMONIOS (TESTIMONIALS) ********** -->
 
 <section id="testimonials">
   <div class="container">
@@ -947,7 +1013,7 @@
             <div class="contact-text">
               <h3>Contact</h3>
                 <p>
-                  Calls +1 (321) 203 4006
+                  <a href="tel:+13212034006">+1 (321) 203-4006</a>
                 </p>
             </div>
           </div>
@@ -983,16 +1049,16 @@
 </section>
 
 <!-- ********** PIE DE PÁGINA (FOOTER) ********** -->
- 
+
 <footer>
   <div class="container">
-    
+
     <div class="footer-grid">
 
       <!-- About -->
       <div class="footer-col footer-about">
-        <h4>Nan & Pops</h4>
-        <p>Ice cream shop with the most select flavors, inspired by family tradition and the sweetest memories.</p>
+        <h4 translate="no">Nan &amp; Pops</h4>
+        <p>Our ice cream shop brings families and friends together in Longwood.</p>
 
         <div class="social-links">
           <a href="https://www.instagram.com/nanandpopsicecream/" class="social-link" target="_blank" aria-label="Instagram">
@@ -1015,7 +1081,7 @@
           <li><a href="#story">Meet Us</a></li>
           <li><a href="#testimonials">Testimonials</a></li>
           <li>
-            <a 
+            <a
               href="https://www.doordash.com/store/nan-&-pops-ice-cream-shop-(n-ronald-reagan-blvd)-longwood-25044905/23191565/?aw=ljco-PoPfiklUwhZ&utm_source=mx_share" 
               target="_blank"
             >
@@ -1030,7 +1096,7 @@
         <h4>Contact Us</h4>
         <address>
           <p><span class="ci">📍</span>351 N Ronald Reagan Blvd, Suite 1005, Longwood, FL 32750, United States.</p>
-          <p><span class="ci">📞</span> Calls +1 321 203 4006</p>
+          <p><span class="ci">📞</span> <a href="tel:+13212034006">+1 (321) 203-4006</a></p>
           <p><span class="ci">📧</span>Nanpopsicecreamshopllc@gmail.com</p>
         </address>
       </div>
@@ -1063,5 +1129,6 @@
 
 <!-- JavaScript -->
 <script src="script.min.js?v=2" defer></script>
+<script src="scoop-game.js?v=5" defer></script>
 </body>
 </html>
